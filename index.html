@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CodeMaster | Aprende Programación</title>
+
+    <meta
+        name="description"
+        content="Aprende programación desde cero con CodeMaster."
+    >
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <!-- ==================== NAVBAR ==================== -->
+
+    <header class="navbar">
+
+        <a href="#inicio" class="logo">
+            <span class="logo-symbol">&lt;/&gt;</span>
+            <span>CodeMaster</span>
+        </a>
+
+        <nav class="nav-menu">
+            <a href="#inicio">Inicio</a>
+            <a href="#tecnologias">Tecnologías</a>
+            <a href="#aprendizaje">Aprendizaje</a>
+            <a href="#recursos">Recursos</a>
+        </nav>
+
+        <button
+            id="themeButton"
+            class="theme-button"
+            type="button"
+            aria-label="Cambiar tema"
+        >
+            🌙
+        </button>
+
+    </header>
+
+
+    <!-- ==================== MAIN ==================== -->
+
+    <main>
+
+        <!-- ==================== HERO ==================== -->
+
+        <section id="inicio" class="hero">
+
+            <div class="hero-background hero-background-one"></div>
+            <div class="hero-background hero-background-two"></div>
+
+            <div class="hero-content">
+
+                <span class="hero-badge">
+                    🚀 PLATAFORMA DE PROGRAMACIÓN
+                </span>
+
+                <h1>
+                    Aprende a programar
+                    <span>desde cero.</span>
+                </h1>
+
+                <p>
+                    Aprende HTML, CSS, JavaScript, backend,
+                    bases de datos, APIs y muchas tecnologías
+                    más mediante ejemplos y proyectos.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a
+                        href="#tecnologias"
+                        class="button primary-button"
+                    >
+                        Comenzar a aprender
+                    </a>
+
+                    <a
+                        href="#aprendizaje"
+                        class="button secondary-button"
+                    >
+                        Ver ruta de aprendizaje
+                    </a>
+
+                </div>
+
+
+                <!-- ESTADÍSTICAS -->
+
+                <div class="hero-stats">
+
+                    <div class="hero-stat">
+                        <div class="stat-icon">💻</div>
+
+                        <strong>11+</strong>
+
+                        <span>Tecnologías</span>
+                    </div>
+
+                    <div class="hero-stat">
+                        <div class="stat-icon">🎯</div>
+
+                        <strong>4</strong>
+
+                        <span>Niveles</span>
+                    </div>
+
+                    <div class="hero-stat">
+                        <div class="stat-icon">🚀</div>
+
+                        <strong>∞</strong>
+
+                        <span>Proyectos</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- VENTANA DE CÓDIGO -->
+
+            <div class="hero-code">
+
+                <div class="code-window">
+
+                    <div class="code-header">
+
+                        <div class="window-buttons">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+
+                        <div class="window-title">
+                            proyecto.js
+                        </div>
+
+                    </div>
+
+                    <pre><code><span class="code-purple">const</span> proyecto = {
+    nombre: <span class="code-green">"CodeMaster"</span>,
+    objetivo: <span class="code-green">"Aprender"</span>,
+
+    tecnologias: [
+        <span class="code-green">"HTML"</span>,
+        <span class="code-green">"CSS"</span>,
+        <span class="code-green">"JavaScript"</span>,
+        <span class="code-green">"Node.js"</span>
+    ],
+
+    progreso: <span class="code-yellow">100</span>
+};
+
+<span class="code-blue">console</span>.log(proyecto);</code></pre>
+
+                </div>
+
+                <div class="code-glow"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================== TECNOLOGÍAS ==================== -->
+
+        <section id="tecnologias" class="section technologies-section">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    TECNOLOGÍAS
+                </span>
+
+                <h2>
+                    Todo lo que necesitas aprender
+                </h2>
+
+                <p>
+                    Explora tecnologías utilizadas en el desarrollo
+                    web moderno y encuentra el camino perfecto para
+                    comenzar a programar.
+                </p>
+
+            </div>
+
+
+            <!-- BUSCADOR -->
+
+            <div class="technology-tools">
+
+                <div class="search-box">
+
+                    <span class="search-icon">
+                        🔎
+                    </span>
+
+                    <input
+                        type="text"
+                        id="technologySearch"
+                        placeholder="Buscar tecnología..."
+                        autocomplete="off"
+                    >
+
+                    <button
+                        id="clearSearch"
+                        class="clear-search"
+                        type="button"
+                        aria-label="Limpiar búsqueda"
+                    >
+                        ×
+                    </button>
+
+                </div>
+
+
+                <!-- FILTROS -->
+
+                <div class="filter-buttons">
+
+                    <button
+                        class="filter-button active"
+                        data-filter="Todas"
+                        type="button"
+                    >
+                        Todas
+                    </button>
+
+                    <button
+                        class="filter-button"
+                        data-filter="Principiante"
+                        type="button"
+                    >
+                        Principiante
+                    </button>
+
+                    <button
+                        class="filter-button"
+                        data-filter="Intermedio"
+                        type="button"
+                    >
+                        Intermedio
+                    </button>
+
+                    <button
+                        class="filter-button"
+                        data-filter="Avanzado"
+                        type="button"
+                    >
+                        Avanzado
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="technology-status">
+
+                <span id="technologyCount">
+                    Cargando tecnologías...
+                </span>
+
+            </div>
+
+
+            <!-- TARJETAS GENERADAS POR JS -->
+
+            <div
+                id="technologyGrid"
+                class="technology-grid"
+            ></div>
+
+
+            <div
+                id="emptyState"
+                class="empty-state"
+            >
+                <div class="empty-icon">
+                    🔎
+                </div>
+
+                <h3>
+                    No encontramos esa tecnología
+                </h3>
+
+                <p>
+                    Probá con otro nombre o cambiá el filtro.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- ==================== APRENDIZAJE ==================== -->
+
+        <section
+            id="aprendizaje"
+            class="learning-section"
+        >
+
+            <div class="learning-content">
+
+                <div class="learning-heading">
+
+                    <span class="section-label">
+                        RUTA DE APRENDIZAJE
+                    </span>
+
+                    <h2>
+                        Aprende paso a paso
+                    </h2>
+
+                    <p>
+                        Empezá con los fundamentos y avanzá
+                        progresivamente hasta crear proyectos
+                        completos.
+                    </p>
+
+                </div>
+
+
+                <div class="learning-steps">
+
+                    <div class="learning-step">
+
+                        <div class="step-number">
+                            01
+                        </div>
+
+                        <div class="step-icon">
+                            &lt;/&gt;
+                        </div>
+
+                        <h3>
+                            HTML
+                        </h3>
+
+                        <p>
+                            Aprende la estructura de las páginas
+                            web y crea tu primer sitio.
+                        </p>
+
+                    </div>
+
+
+                    <div class="learning-step">
+
+                        <div class="step-number">
+                            02
+                        </div>
+
+                        <div class="step-icon">
+                            #
+                        </div>
+
+                        <h3>
+                            CSS
+                        </h3>
+
+                        <p>
+                            Diseña interfaces modernas, responsive
+                            y llenas de animaciones.
+                        </p>
+
+                    </div>
+
+
+                    <div class="learning-step">
+
+                        <div class="step-number">
+                            03
+                        </div>
+
+                        <div class="step-icon">
+                            JS
+                        </div>
+
+                        <h3>
+                            JavaScript
+                        </h3>
+
+                        <p>
+                            Aprende lógica, eventos, funciones
+                            e interacción.
+                        </p>
+
+                    </div>
+
+
+                    <div class="learning-step">
+
+                        <div class="step-number">
+                            04
+                        </div>
+
+                        <div class="step-icon">
+                            N
+                        </div>
+
+                        <h3>
+                            Backend
+                        </h3>
+
+                        <p>
+                            Descubre servidores, APIs, bases
+                            de datos y aplicaciones reales.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================== RECURSOS ==================== -->
+
+        <section
+            id="recursos"
+            class="section resources-section"
+        >
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    RECURSOS
+                </span>
+
+                <h2>
+                    Herramientas para programadores
+                </h2>
+
+                <p>
+                    Todo lo necesario para practicar y mejorar
+                    tus habilidades.
+                </p>
+
+            </div>
+
+
+            <div class="resource-grid">
+
+                <article class="resource-card">
+
+                    <div class="resource-icon">
+                        💻
+                    </div>
+
+                    <span class="resource-tag">
+                        PRÓXIMAMENTE
+                    </span>
+
+                    <h3>
+                        Editor de código
+                    </h3>
+
+                    <p>
+                        Escribí HTML, CSS y JavaScript y observá
+                        el resultado directamente.
+                    </p>
+
+                </article>
+
+
+                <article class="resource-card">
+
+                    <div class="resource-icon">
+                        🧠
+                    </div>
+
+                    <span class="resource-tag">
+                        PRÓXIMAMENTE
+                    </span>
+
+                    <h3>
+                        Quizzes
+                    </h3>
+
+                    <p>
+                        Poné a prueba tus conocimientos con
+                        preguntas interactivas.
+                    </p>
+
+                </article>
+
+
+                <article class="resource-card">
+
+                    <div class="resource-icon">
+                        🛠️
+                    </div>
+
+                    <span class="resource-tag">
+                        PRÓXIMAMENTE
+                    </span>
+
+                    <h3>
+                        Proyectos
+                    </h3>
+
+                    <p>
+                        Aprende construyendo proyectos reales
+                        desde cero.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==================== MODAL ==================== -->
+
+    <div
+        id="techModal"
+        class="modal"
+        aria-hidden="true"
+    >
+
+        <div class="modal-content">
+
+            <button
+                id="closeModal"
+                class="close-modal"
+                type="button"
+                aria-label="Cerrar"
+            >
+                ×
+            </button>
+
+            <div class="modal-top">
+
+                <span
+                    id="modalLabel"
+                    class="section-label"
+                >
+                    TECNOLOGÍA
+                </span>
+
+                <span
+                    id="modalLevel"
+                    class="modal-level"
+                >
+                    Principiante
+                </span>
+
+            </div>
+
+            <h2 id="modalTitle">
+                Tecnología
+            </h2>
+
+            <p id="modalDescription">
+                Información de la tecnología.
+            </p>
+
+
+            <div class="modal-uses">
+
+                <h3>
+                    ¿Para qué sirve?
+                </h3>
+
+                <ul id="modalUses"></ul>
+
+            </div>
+
+
+            <div class="modal-example">
+
+                <div class="example-header">
+
+                    <h3>
+                        Ejemplo
+                    </h3>
+
+                    <span>
+                        CODE
+                    </span>
+
+                </div>
+
+                <pre><code id="modalCode"></code></pre>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ==================== FOOTER ==================== -->
+
+    <footer>
+
+        <div class="footer-inner">
+
+            <div class="footer-logo">
+                <span>&lt;/&gt;</span>
+                CodeMaster
+            </div>
+
+            <p>
+                Aprende programación construyendo proyectos reales.
+            </p>
+
+            <div class="footer-line"></div>
+
+            <p class="copyright">
+                © 2026 CodeMaster · Hecho para aprender programación.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="./script.js"></script>
+
+</body>
+</html>

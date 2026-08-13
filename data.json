@@ -1,0 +1,151 @@
+{
+    "tecnologias": [
+        {
+            "nombre": "HTML",
+            "categoria": "Frontend",
+            "nivel": "Principiante",
+            "descripcion": "HTML se utiliza para crear la estructura y el contenido de una página web.",
+            "usos": [
+                "Crear títulos",
+                "Crear párrafos",
+                "Agregar imágenes",
+                "Crear enlaces",
+                "Crear formularios",
+                "Organizar contenido"
+            ]
+        },
+        {
+            "nombre": "CSS",
+            "categoria": "Frontend",
+            "nivel": "Principiante",
+            "descripcion": "CSS se utiliza para diseñar y dar estilo a las páginas web.",
+            "usos": [
+                "Colores",
+                "Tipografías",
+                "Diseños",
+                "Animaciones",
+                "Responsive design",
+                "Transiciones"
+            ]
+        },
+        {
+            "nombre": "JavaScript",
+            "categoria": "Frontend",
+            "nivel": "Intermedio",
+            "descripcion": "JavaScript permite agregar lógica e interactividad a las páginas web.",
+            "usos": [
+                "Botones",
+                "Eventos",
+                "Animaciones",
+                "Formularios",
+                "Aplicaciones web",
+                "Comunicación con APIs"
+            ]
+        },
+        {
+            "nombre": "TypeScript",
+            "categoria": "Programación",
+            "nivel": "Intermedio",
+            "descripcion": "TypeScript amplía JavaScript incorporando un sistema de tipos y herramientas adicionales.",
+            "usos": [
+                "Proyectos grandes",
+                "Detectar errores",
+                "Tipado",
+                "Mejorar el mantenimiento",
+                "Aplicaciones web"
+            ]
+        },
+        {
+            "nombre": "Vite",
+            "categoria": "Herramienta",
+            "nivel": "Intermedio",
+            "descripcion": "Vite es una herramienta para desarrollar y construir aplicaciones web modernas.",
+            "usos": [
+                "Crear proyectos",
+                "Servidor de desarrollo",
+                "Recarga rápida",
+                "Construcción de aplicaciones",
+                "Optimización"
+            ]
+        },
+        {
+            "nombre": "Node.js",
+            "categoria": "Backend",
+            "nivel": "Intermedio",
+            "descripcion": "Node.js permite ejecutar JavaScript fuera del navegador.",
+            "usos": [
+                "Servidores",
+                "APIs",
+                "Backend",
+                "Herramientas",
+                "Aplicaciones"
+            ]
+        },
+        {
+            "nombre": "Git",
+            "categoria": "Herramienta",
+            "nivel": "Intermedio",
+            "descripcion": "Git permite controlar las versiones de un proyecto y guardar su historial de cambios.",
+            "usos": [
+                "Guardar versiones",
+                "Historial",
+                "Ramas",
+                "Trabajo en equipo",
+                "Recuperar cambios"
+            ]
+        },
+        {
+            "nombre": "APIs",
+            "categoria": "Backend",
+            "nivel": "Intermedio",
+            "descripcion": "Las APIs permiten que diferentes aplicaciones y servicios puedan comunicarse.",
+            "usos": [
+                "Obtener información",
+                "Enviar datos",
+                "Conectar servicios",
+                "Aplicaciones web",
+                "Servicios externos"
+            ]
+        },
+        {
+            "nombre": "Bases de datos",
+            "categoria": "Datos",
+            "nivel": "Intermedio",
+            "descripcion": "Una base de datos permite almacenar, organizar y consultar información.",
+            "usos": [
+                "Usuarios",
+                "Contraseñas",
+                "Productos",
+                "Progreso",
+                "Configuraciones",
+                "Información de aplicaciones"
+            ]
+        },
+        {
+            "nombre": "Three.js",
+            "categoria": "Gráficos",
+            "nivel": "Avanzado",
+            "descripcion": "Three.js es una biblioteca de JavaScript utilizada para crear gráficos y experiencias 3D en la web.",
+            "usos": [
+                "Modelos 3D",
+                "Animaciones",
+                "Escenas 3D",
+                "Experiencias interactivas",
+                "Visualizaciones"
+            ]
+        },
+        {
+            "nombre": "WebSockets",
+            "categoria": "Tiempo real",
+            "nivel": "Avanzado",
+            "descripcion": "WebSockets permiten mantener una comunicación en tiempo real entre un navegador y un servidor.",
+            "usos": [
+                "Chats",
+                "Juegos online",
+                "Notificaciones",
+                "Datos en tiempo real",
+                "Aplicaciones colaborativas"
+            ]
+        }
+    ]
+}
